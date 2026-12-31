@@ -1,0 +1,84 @@
+[
+  {
+    "title": "Free Step Code Desktop credits",
+    "provider": "StepFun",
+    "value_usd": null,
+    "quota": null,
+    "requires_card": null,
+    "requires_phone": null,
+    "requires_reply": null,
+    "eligibility": "No subscription required",
+    "deadline": "2026-12-31",
+    "claim_url": "https://platform.stepfun.ai/step-code",
+    "risk_flags": [
+      "credit amount not stated",
+      "requires desktop app"
+    ],
+    "summary": "StepFun is offering free Step Code Desktop credits, claimable in the app with no subscription required, through December 31, 2026.",
+    "barrier": 0
+  },
+  {
+    "title": "1 year of free Kiro Pro+ for startups",
+    "provider": "Kiro",
+    "value_usd": null,
+    "quota": "2,000 credits per user per month for 1 year",
+    "requires_card": null,
+    "requires_phone": null,
+    "requires_reply": null,
+    "eligibility": "Early-stage to Series A startups (VC backing not required); must sign in with AWS using an email that matches the startup's domain",
+    "deadline": null,
+    "claim_url": "https://kiro.dev/startups",
+    "risk_flags": [
+      "deadline_year_not_stated (post says Dec 31)",
+      "no deadline stated",
+      "requires_aws_sign_in",
+      "requires_company_domain_email"
+    ],
+    "summary": "Early-stage to Series A startups can apply by Dec 31 (year not stated) for 1 year of free Kiro Pro+ with 2,000 credits per user per month.",
+    "barrier": 0
+  },
+  {
+    "title": "Claude Pro 7-day free trial referral links",
+    "provider": "Anthropic",
+    "value_usd": null,
+    "quota": "7-day Claude Pro trial",
+    "requires_card": null,
+    "requires_phone": null,
+    "requires_reply": true,
+    "eligibility": null,
+    "deadline": null,
+    "claim_url": null,
+    "risk_flags": [
+      "dm_required",
+      "first_come_first_served",
+      "no claim link",
+      "no deadline stated",
+      "no_direct_link",
+      "reply-to-claim",
+      "third_party_referral"
+    ],
+    "summary": "The poster offers referral links for a 7-day Claude Pro free trial, first-come-first-served, to people who DM them.",
+    "barrier": 1
+  },
+  {
+    "title": "Tencent Xiaoyuan AI (腾讯小元 AI) free invite code",
+    "provider": "Tencent",
+    "value_usd": null,
+    "quota": null,
+    "requires_card": null,
+    "requires_phone": null,
+    "requires_reply": null,
+    "eligibility": "Queue for a code; after receiving one, you are expected to submit a new code back to the pool",
+    "deadline": null,
+    "claim_url": "doufe.cn",
+    "risk_flags": [
+      "invite_code_relay",
+      "no deadline stated",
+      "official_affiliation_not_stated",
+      "queue_required",
+      "third_party_site"
+    ],
+    "summary": "The post offers free Tencent Xiaoyuan AI invite codes through a queue-based shared code pool at doufe.cn, where recipients are asked to contribute a new code to keep the relay going.",
+    "barrier": 0
+  }
+]
