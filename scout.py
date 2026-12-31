@@ -120,3 +120,13 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# --- feed ingestion -------------------------------------------------------
+def fetch_feed(url):
+    """Fetch a public page/feed and return plain text for extraction."""
+    req = urllib.request.Request(url, headers={"User-Agent": "FreeTierScout/0.1"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        raw = r.read().decode("utf-8", "ignore")
+    text = re.sub(r"<script.*?</script>|<style.*?</style>", " ", raw, flags=re.S)
+    text = re.sub(r"<[^>]+>", " ", text)
+    return re.sub(r"\s+", " ", text).strip()
